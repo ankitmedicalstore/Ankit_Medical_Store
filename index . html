@@ -1,0 +1,50 @@
+html
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ankit(kushwaha)Medical Store - 24 घंटे सेवा</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; background-color: #f4f9f9; color: #333; }
+        header { background-color: #008080; color: white; text-align: center; padding: 25px 15px; }
+        .badge { display: inline-block; background-color: #ff9800; color: white; padding: 6px 15px; border-radius: 20px; font-weight: bold; font-size: 15px; margin-top: 10px; }
+        .container { padding: 20px; max-width: 800px; margin: auto; }
+        .card { background: white; padding: 18px; margin-bottom: 15px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+        h2 { color: #008080; margin-top: 0; }
+        ul { line-height: 1.8; }
+        footer { text-align: center; padding: 15px; background: #004d4d; color: white; margin-top: 20px; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Ankit(kushwaha)Medical Store</h1>
+        <p>सही दाम पर असली दवाइयां और स्वास्थ्य सेवाएं</p>
+        <div class="badge">24 घंटे सेवा उपलब्ध है</div>
+    </header>
+
+    <div class="container">
+        <div class="card">
+            <h2>हमारी सेवाएं</h2>
+            <ul>
+                <li>सभी प्रकार की अंग्रेजी दवाइयां</li>
+                <li>इमरजेंसी दवाइयों के लिए 24 घंटे सेवा उपलब्ध</li>
+                <li>बीपी (BP) और शुगर (Sugar) की जांच</li>
+                <li>सभी जरूरी हेल्थकेयर और बेबी केयर प्रोडक्ट्स</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>पता और समय</h2>
+            <p><strong>पता:</strong> फैजीपुर चौराहा, मंझनपुर, कौशांबी, उत्तर प्रदेश (Phaijipur Chauraha, Manjhanpur, Kaushambi, Uttar Pradesh)</p>
+            <p><strong>समय:</strong> 24 घंटे सेवा उपलब्ध है (सोमवार से रविवार)</p>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Ankit(kushwaha)Medical Store/Manjhanpur Kaushambi</p>
+    </footer>
+mobile number 7071145694
+</body>
+</html>
